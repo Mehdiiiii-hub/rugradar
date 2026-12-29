@@ -5,7 +5,7 @@
 RugRadar reads a token directly from the blockchain, looks for the mechanisms
 that scams are built on, follows the money behind the launch, and computes what
 would be left if the insiders sold. A local model (Ollama) then explains the
-result, and every fact it writes is checked against the evidence.
+result, and every number and address it writes is checked against the evidence.
 
 On-chain sibling of [CyberSOC AI](https://github.com/Mehdiiiii-hub/cybersoc-ai)
 (blue team) and [AI Recon Assistant](https://github.com/Mehdiiiii-hub/ai-recon-assistant)
@@ -224,8 +224,8 @@ Each of these lines has a test in `tests/test_app.py`.
 - **Sample cases are synthetic**: invented tokens, served by an offline fake of the
   Solana RPC (`tests/fakechain.py`), so the real collector, parsers and rules run
   from end to end. [Example report](reports/example_report.md).
-- **Not measured yet**: detection rate on real tokens, and the funding trace on a real
-  launch. That is the first roadmap item.
+- **Not measured yet**: the detection rate. Three real tokens have been read so far,
+  which is enough to find mistakes, not to give a percentage.
 
 ## Limits
 
@@ -265,13 +265,15 @@ rugradar/
 ├── app/                 # local server (Starlette) and the built interface
 ├── web/                 # source of the interface (React, GSAP, Lenis, React Bits)
 ├── data/samples/        # six synthetic cases
+├── docs/case-study/     # two real tokens, with their evidence files
 ├── docs/COMPRENDRE.md   # how rug pulls work, step by step (French)
 └── tests/               # 223 tests (pytest), all offline
 ```
 
 ## Roadmap
 
-- [ ] Case studies on real tokens
+- [x] First [case study](docs/case-study/README.md) on real tokens
+- [ ] Detection rate on a batch of real tokens, scanned again the next day
 - [ ] Liquidity ownership for position-based pools
 - [x] Trace who funded the launch block wallets
 - [ ] Follow the money more than one step back

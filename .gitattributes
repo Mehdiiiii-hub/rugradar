@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Built from web/, not written by hand
+app/static/** linguist-generated
+web/package-lock.json linguist-generated
