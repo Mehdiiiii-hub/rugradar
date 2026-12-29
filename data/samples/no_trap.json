@@ -1,0 +1,207 @@
+{
+  "sha256": "76701f127ca85aad162e8e43aade708f24ea7da02ae0cd0b0a84b7cd58b8d4ad",
+  "evidence": {
+    "mint": "G2eWJvNSAnde2hNkchgvoYnBqhiWSmuG2Q71uRNP7uxf",
+    "scanned_at": 1798480800,
+    "rpc_host": "synthetic.invalid",
+    "synthetic": true,
+    "name": "Paper Lantern",
+    "symbol": "PLNT",
+    "program": "spl-token-2022",
+    "decimals": 6,
+    "supply": 1000000000000000,
+    "mint_authority": null,
+    "freeze_authority": null,
+    "extensions": [
+      {
+        "extension": "metadataPointer",
+        "state": {
+          "authority": null,
+          "metadataAddress": "G2eWJvNSAnde2hNkchgvoYnBqhiWSmuG2Q71uRNP7uxf"
+        }
+      },
+      {
+        "extension": "tokenMetadata",
+        "state": {
+          "mint": "G2eWJvNSAnde2hNkchgvoYnBqhiWSmuG2Q71uRNP7uxf",
+          "name": "Paper Lantern",
+          "symbol": "PLNT",
+          "uri": "https://example.invalid",
+          "updateAuthority": null,
+          "additionalMetadata": []
+        }
+      }
+    ],
+    "name_tricks": [],
+    "curve": null,
+    "holders": [
+      {
+        "owner": "CwXuzGphBtsS5qtZM5VRgj864UW3t8rE6Tts8asxWRgF",
+        "amount": 184000000000000,
+        "kind": "pool",
+        "label": "PumpSwap pool",
+        "frozen": false
+      },
+      {
+        "owner": "EaZP2N1W79KDZcNRvGaokeNwo92z8s61tGKsCHreq4yU",
+        "amount": 31000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "8VoyHZxQTfw6pyg6jy3Bs2iNaqT5T2SRJS7QPdEqwdkW",
+        "amount": 28000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "DwrtDBPdJGx2uq3JN3cYyZcH3VnJLkcRTaWGTegj8PBs",
+        "amount": 26000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "63fd3zTT2oT8oz4XNwJzmqXE3rkruNs2pNh3wpNKKbQz",
+        "amount": 23000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "6oNxKyaGGN9gEZvSJTcW5CyVDmHNa39inYToofFSJnpm",
+        "amount": 22000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "5rV1ovaTvrdAo4W6sSeFXPiVdwk8mzSXe1xqGfdJfDVN",
+        "amount": 19000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "HNdEQ6Zgtm57efwXiVwyRhs2uCyCBC9Q3miqeLaCj1g4",
+        "amount": 18000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "GPPoYriv9LXciQai87B15B8xZ1AnFVJbSGEJstfEzJqy",
+        "amount": 16000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "5FaHxQZKDx3929ZV9pW7ZtYf8MhtkC3mnMSNUQxEYX17",
+        "amount": 15000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "Em4VMAK11ei1yN3LvVHjE53Nby85HsBUgwPJM8MXSWsx",
+        "amount": 13000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "BhgZrv1uTxcLRGfwz5g2ciSx2AMuuRUCBkEHDyXKcVVq",
+        "amount": 12000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "GuNmG3tyuyGaHqJeqnZbi6XMMZPuqaaG2kz9FubZy7bp",
+        "amount": 12000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "3tX6HQ8iSZ2bFJf2SwyaXqDHNFDY7Etg9vmWXaGpCZ67",
+        "amount": 11000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "J8nzqCptis5RmVZLu8p4wJaXkpJCGy3NgBELVYic6VQ3",
+        "amount": 9000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "4Q4K1QLBBMcN2x5yNwAxSLTXfitkXvfzGJWtBgWzqk8D",
+        "amount": 8000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      }
+    ],
+    "pools": [
+      {
+        "address": "CwXuzGphBtsS5qtZM5VRgj864UW3t8rE6Tts8asxWRgF",
+        "dex": "pumpswap",
+        "quote": "So11111111111111111111111111111111111111112",
+        "liquidity_usd": 212000,
+        "created_at": 1796457600,
+        "buys_24h": 4120,
+        "sells_24h": 3890,
+        "base_tokens": 184000000,
+        "market_cap_usd": 576000,
+        "quote_depth_usd": null
+      }
+    ],
+    "lp": {
+      "pool": "CwXuzGphBtsS5qtZM5VRgj864UW3t8rE6Tts8asxWRgF",
+      "pool_type": "PumpSwap pool",
+      "lp_mint": "E961d4zGWJYN7nwE4LaMN8dLSfkshdi62ZnuFMMzBXCV",
+      "total": 4194352106721,
+      "burned": 4194352106721,
+      "holders": []
+    },
+    "launch": {
+      "slot": 386002377,
+      "creator": "BhgZrv1uTxcLRGfwz5g2ciSx2AMuuRUCBkEHDyXKcVVq",
+      "creator_bought": 12000000000000,
+      "creator_holds": 12000000000000,
+      "buyers": {
+        "7po7aJ8rDzmbMt7KtNmStJzYz81XsRFEBQMw5E5cjehL": 8000000000000
+      },
+      "time": 1798478400,
+      "insiders": [
+        {
+          "wallet": "7po7aJ8rDzmbMt7KtNmStJzYz81XsRFEBQMw5E5cjehL",
+          "bought": 8000000000000,
+          "holds": 0,
+          "funder": "5c2u1jJ5x8dKXJyms4sTG5rejsH2ckVaUmTkPv53CeQd",
+          "funder_kind": "service",
+          "funded_at": 1795478400,
+          "payment": "funding of 7po7aJ8rDzmbMt7KtNmStJzYz81XsRFEBQMw5E5cjehL",
+          "funder_age": null,
+          "established": false
+        }
+      ]
+    },
+    "checks": {
+      "control": "ok",
+      "holders": "ok",
+      "market": "ok",
+      "lp": "ok",
+      "launch": "ok",
+      "funding": "ok",
+      "namesakes": "ok"
+    },
+    "namesakes": []
+  }
+}

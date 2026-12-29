@@ -1,0 +1,331 @@
+{
+  "sha256": "3beecd8728ec9251c71870220743aaefad811621a9c00d3e5ad7171aef56487c",
+  "evidence": {
+    "mint": "4CnWwRXGMKP2oEe8umnjAS5SUGY3m5v8ryc2Qwgbpump",
+    "scanned_at": 1798550700,
+    "rpc_host": "mainnet.helius-rpc.com",
+    "synthetic": false,
+    "name": "Souper Inu",
+    "symbol": "SI",
+    "program": "spl-token-2022",
+    "decimals": 6,
+    "supply": 981350376688216,
+    "mint_authority": null,
+    "freeze_authority": null,
+    "extensions": [
+      {
+        "extension": "metadataPointer",
+        "state": {
+          "authority": null,
+          "metadataAddress": "4CnWwRXGMKP2oEe8umnjAS5SUGY3m5v8ryc2Qwgbpump"
+        }
+      },
+      {
+        "extension": "tokenMetadata",
+        "state": {
+          "additionalMetadata": [],
+          "mint": "4CnWwRXGMKP2oEe8umnjAS5SUGY3m5v8ryc2Qwgbpump",
+          "name": "Souper Inu",
+          "symbol": "SI",
+          "updateAuthority": null,
+          "uri": "https://ipfs.io/ipfs/bafkreich74panegomhnp7mibyy3bl5qxfpx6kft5k5cxte5o7u7zeqwree"
+        }
+      }
+    ],
+    "name_tricks": [],
+    "curve": null,
+    "holders": [
+      {
+        "owner": "3zmncEPUoGchY8FRnqd4VgPTB7AJhvQJuWNEsUzrKLkQ",
+        "amount": 910517615149089,
+        "kind": "pool",
+        "label": "PumpSwap pool",
+        "frozen": false
+      },
+      {
+        "owner": "8hzcYNfiB12aX33sP4hGqoXW4rszQmCPAuRDFvbSx8Hy",
+        "amount": 44799396578217,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "9Ypmvs4X8MyiwNU6uVafUrxgMcTVFAaDoHp4wsP1xNps",
+        "amount": 17577968904735,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "ByHUUDmUiAkkapEUpFQUfm8YT2rABoZ1SBMb7CfSAhQE",
+        "amount": 2988464269038,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "3wfaqjzZKa98ZfhTAT4cFyvUjaRkSfsJ46t2XNSuErd1",
+        "amount": 2500795450708,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "Gbr6VvRJqV3nVZEZJB5wBD5582mm7wTYKiQ3junZJnvA",
+        "amount": 1025587182649,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "BM9CcyErJcu2mjrFvUsRRrD3snGeHDDVirJLvL6EjvMN",
+        "amount": 768293677884,
+        "kind": "program",
+        "label": "unidentified program or multisig",
+        "frozen": false
+      },
+      {
+        "owner": "9UnZnrFJ1CXCmCorgGU9NvYkX5np1h4v4ympx3Nrdw3v",
+        "amount": 530605085641,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "CBPRvoofhJgXsj947pSL9VSRdRN62xRrbt8rofC7PAi6",
+        "amount": 366223444885,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "Mu2dKJqjeMZgW56scW13eACQBiXSvhDQnfWnu6dqPyT",
+        "amount": 146389599058,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "FmMAQsAQrFedBbh5XLP4gKKcnvUZ8Z9YBQo9x8Y8385u",
+        "amount": 118881373264,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "Gv1z2pc85s8ko9AXm7jTkHfrgEY1YuqWSE3bCsexofzb",
+        "amount": 4831696455,
+        "kind": "program",
+        "label": "unidentified program or multisig",
+        "frozen": false
+      },
+      {
+        "owner": "8psNvWTrdNTiVRNzAgsou9kETXNJm2SXZyaKuJraVRtf",
+        "amount": 3164244838,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
+        "amount": 1076280357,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "HaPsc9LDT85bGKoygGET5HtcPfuxQf8nxa5aN5nDfK7z",
+        "amount": 1037664503,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "Fs9RN3wAsuJKPbTmtX5eek1bhW5krNH8RkQxkFAtgNfR",
+        "amount": 24830464,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "3CiuxrXNYYKVthoDPuoc2EufuqdpEgx1ApUem79ztKDr",
+        "amount": 10555313,
+        "kind": "pool",
+        "label": "pump.fun bonding curve",
+        "frozen": false
+      },
+      {
+        "owner": "CsfbemEff5LYiiigZ3PGjWHFEX1cDi1Tjj3iYkPS99KJ",
+        "amount": 8050093,
+        "kind": "program",
+        "label": "unidentified program or multisig",
+        "frozen": false
+      },
+      {
+        "owner": "3GjsEMNpNhXWLsBUcN53vu38yEuZQfbzbABEN7BCM7Ki",
+        "amount": 2650833,
+        "kind": "pool",
+        "label": "pump.fun bonding curve",
+        "frozen": false
+      },
+      {
+        "owner": "HemBp2mbxDT4VWfFo5mTBMEtsAMtUTGfKpDyhbv2iccV",
+        "amount": 153,
+        "kind": "pool",
+        "label": "pump.fun bonding curve",
+        "frozen": false
+      }
+    ],
+    "pools": [
+      {
+        "address": "3zmncEPUoGchY8FRnqd4VgPTB7AJhvQJuWNEsUzrKLkQ",
+        "dex": "pumpswap",
+        "quote": "So11111111111111111111111111111111111111112",
+        "liquidity_usd": 1302.07,
+        "created_at": 1798439233,
+        "buys_24h": 19,
+        "sells_24h": 9,
+        "base_tokens": 910517615,
+        "market_cap_usd": 1265,
+        "quote_depth_usd": null
+      }
+    ],
+    "lp": {
+      "pool": "3zmncEPUoGchY8FRnqd4VgPTB7AJhvQJuWNEsUzrKLkQ",
+      "pool_type": "PumpSwap pool",
+      "lp_mint": "F3GaVSH9bY4pdCc7fUKumxetM1akywmMDPwB9i1tG8Lj",
+      "total": 4193388282604,
+      "burned": 4193388282604,
+      "holders": []
+    },
+    "launch": {
+      "slot": 486896185,
+      "creator": "Ht62StajmJBsiAdDzkAZKw5fsbWTkToqSgy2sHJCmREt",
+      "creator_bought": 793100000000000,
+      "creator_holds": 0,
+      "buyers": {
+        "733N2bbMV9EAwRsNkefQx17RCTPhwNzgdSi96e4eqfaU": 85444186209163
+      },
+      "time": 1798439233,
+      "insiders": [
+        {
+          "wallet": "733N2bbMV9EAwRsNkefQx17RCTPhwNzgdSi96e4eqfaU",
+          "bought": 85444186209163,
+          "holds": 0,
+          "funder": "9ore7zhJsZprYHNSnCvVE2RRjaQdaNADQ9njWkKt3gfN",
+          "funder_kind": "new hub",
+          "funded_at": 1798276122,
+          "payment": "5js7bhvfGSFm5YNdQZu4Xg77jPc47sooGT6H34YFPbadVcuES7LhHRBsHUfLgdGgSMC3R215oagRn6U844JyeP4V",
+          "funder_age": 78,
+          "established": false
+        }
+      ]
+    },
+    "checks": {
+      "control": "ok",
+      "holders": "ok",
+      "market": "ok",
+      "lp": "ok",
+      "launch": "ok",
+      "funding": "ok",
+      "namesakes": "ok"
+    },
+    "namesakes": [
+      {
+        "mint": "6GArob3Qw3MNj2Tr46sRn59oDcGVfvNyrG7ZuNfntoLE",
+        "created_at": 1798455871,
+        "liquidity_usd": 10242.96
+      },
+      {
+        "mint": "9TeVGzDo5pUp6oDcA2ufrSN5CytwoJcdvKiAoCbepump",
+        "created_at": 1798435755,
+        "liquidity_usd": 7605.83
+      },
+      {
+        "mint": "7Vbjs5wc7TGno3hYEEuRgsQXovpHc8CsqnCM9BB1stSS",
+        "created_at": 1798436416,
+        "liquidity_usd": 7583.03
+      },
+      {
+        "mint": "5zcQb67qSQdnEAs76nzdPRRiiD9BwGo319MCnjDxLdoo",
+        "created_at": 1798435780,
+        "liquidity_usd": 2373.82
+      },
+      {
+        "mint": "DJNX6xDKPEfCcCcRTh5GFsdAsurBnH3KuYxNPMpcpump",
+        "created_at": 1798440962,
+        "liquidity_usd": 1359.7
+      },
+      {
+        "mint": "GyfJcTsvDXmBUVfsh1F39N3i4rzut49RKv6UuifLpump",
+        "created_at": 1798456418,
+        "liquidity_usd": 1192.28
+      },
+      {
+        "mint": "DT5da5LDLU1PdBq5V12XfoHFcYc5pmFrXGiYx12iD2aW",
+        "created_at": 1798480017,
+        "liquidity_usd": 1138.05
+      },
+      {
+        "mint": "vL4FYfdmPciH8hC5JaKEjZGLaDi6mqWVi91W94v5Unu",
+        "created_at": 1798499647,
+        "liquidity_usd": 0.0
+      },
+      {
+        "mint": "AtEwBzJCq6BdSXf5r3ro9YQVnMXtRQxF3j99LRQuozJs",
+        "created_at": 1798476980,
+        "liquidity_usd": 0.0
+      },
+      {
+        "mint": "4261M4ssrydr6qnVzYzfRaMVLHFMgPMVd7soP7mxGgkS",
+        "created_at": 1798476832,
+        "liquidity_usd": 0.0
+      },
+      {
+        "mint": "Lb8NKU6gkG3chMD61nVevJSSJuD1PugeN83GDXu6jUu",
+        "created_at": 1798476955,
+        "liquidity_usd": 0.0
+      },
+      {
+        "mint": "3PmTPuy8zZ3ooVuz1UJZ9YFZc8JXj9RKNH9WxH6sDAu8",
+        "created_at": 1798479317,
+        "liquidity_usd": 0.0
+      },
+      {
+        "mint": "4ghrm2dcMCrXG7Rx3848ArRhPb8mAQN4PkCphkhQVkLa",
+        "created_at": 1798438284,
+        "liquidity_usd": 0.0
+      },
+      {
+        "mint": "4XRzGYyozpvHBXVames4s7iM6pWaoHM6gXHbJbeBpump",
+        "created_at": 1798435734,
+        "liquidity_usd": 0.0
+      },
+      {
+        "mint": "Djv25ju7D8pNkWGzj1ps4aLwXqmhCH1Ah9bmWgWyYMoA",
+        "created_at": 1798435929,
+        "liquidity_usd": 0.0
+      },
+      {
+        "mint": "2jkaXs2CMEqT4YvmjPbAC8L2EYYBKFbxCmbaomExPPYh",
+        "created_at": 1798464586,
+        "liquidity_usd": 0.0
+      },
+      {
+        "mint": "DVQTDwtdviV2h8uGCiWYH4TshZRacntizVTMRrh7pump",
+        "created_at": 1798466318,
+        "liquidity_usd": 0.0
+      },
+      {
+        "mint": "HTfLo1huSZFk2BcT7P1FksNDqPAzD8j2U83SMnSipump",
+        "created_at": 1798436086,
+        "liquidity_usd": 0.0
+      },
+      {
+        "mint": "EdFbv18qcmy5awtjHixsDHjUdp2M1GwyvdXXU8enpump",
+        "created_at": 1798436931,
+        "liquidity_usd": 0.0
+      }
+    ]
+  }
+}

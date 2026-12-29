@@ -1,0 +1,8 @@
+requests>=2.31
+python-dotenv>=1.0
+starlette>=1.7
+uvicorn>=0.30
+
+# Tests only
+pytest>=8.0
+httpx2>=2.0

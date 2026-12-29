@@ -1,0 +1,160 @@
+{
+  "sha256": "39d6f8f9589d1da3680074fa59fb0fc994ac45d777f17c21fa38954d049024ba",
+  "evidence": {
+    "mint": "AcXshNsVDxgVQTHPJfZzDZq2AdX85anTj9XTEHeeuNa7",
+    "scanned_at": 1798480800,
+    "rpc_host": "synthetic.invalid",
+    "synthetic": true,
+    "name": "Harbor Cat",
+    "symbol": "HCAT",
+    "program": "spl-token",
+    "decimals": 6,
+    "supply": 1000000000000000,
+    "mint_authority": null,
+    "freeze_authority": null,
+    "extensions": [],
+    "name_tricks": [],
+    "curve": null,
+    "holders": [
+      {
+        "owner": "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL",
+        "amount": 380000000000000,
+        "kind": "pool",
+        "label": "Raydium CPMM pools",
+        "frozen": false
+      },
+      {
+        "owner": "8LcFcL1kvdfYruUntoMBA943kDAEhnniKdFNG6jdkb3b",
+        "amount": 48000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "96e3vUBnyuRhCn7Du7a72ZdxBQXFMyqU4Gv18p5vGTv2",
+        "amount": 39000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "8V3pHXjmYJGYQjHhid8h85kH75GYVQ7o9wrtkCQ27SYd",
+        "amount": 32000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "HCAZbyh9KvBLpsdaBswnaik1DgA1wKnZheQpEAm4fvz8",
+        "amount": 27000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "2s5dQRyyYfZuzb2z3XyvoaSSomDHZxX5PtHQi8pnq4Mj",
+        "amount": 21000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "7VotvJi6NDLTNLVonBLC2fmcdjSuKpS3faE7W9N6jMV6",
+        "amount": 19000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "FS8vD2MkohbB9AUq6wj21JxA1gHLJnwDoKi594nCjzdV",
+        "amount": 16000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "2UzpotaSCqMxdJg5rHMVaYWKV8NUmUXUpS6EV6fSoVHa",
+        "amount": 14000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "Hw8Kw3ZCztKfi9YXmnqTPoWBt32rx6MsaWP7dNLftB7s",
+        "amount": 12000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "ARsQr8rXDKzdiGXwM1czaC6rxoQWaw3CkuuoLLjrjA2G",
+        "amount": 11000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "9XJhcMMYqPBXsnMwx7MTxTqdv73Sbfr5iyyapovsBWA5",
+        "amount": 9000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "9usYFYUo5WgxpXG8d7DkhXF7DKVNgEzVUpXNBiouRkuU",
+        "amount": 8000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "3Dy5sVnvoVFkUwVG6KtVhiEjaZc8QEREHbCLZ6sbmnc5",
+        "amount": 7000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      }
+    ],
+    "pools": [
+      {
+        "address": "9ENSEi9oc2oxJZP9dknfY3Hs5H5Kb5EwYwRQvWM4VB21",
+        "dex": "raydium",
+        "quote": "So11111111111111111111111111111111111111112",
+        "liquidity_usd": 61200,
+        "created_at": 1798214400,
+        "buys_24h": 860,
+        "sells_24h": 655,
+        "base_tokens": 380000000,
+        "market_cap_usd": 80500,
+        "quote_depth_usd": null
+      }
+    ],
+    "lp": {
+      "pool": "9ENSEi9oc2oxJZP9dknfY3Hs5H5Kb5EwYwRQvWM4VB21",
+      "pool_type": "Raydium CPMM pool",
+      "lp_mint": "ER8vpLfvMLUJdrmzWs35m8HVLYESsWEPEevvHzDtUkoH",
+      "total": 1000000000000,
+      "burned": 80000000000,
+      "holders": [
+        {
+          "owner": "9om1XdZYEiTb6jvVYWCqYnxWEy8BKqchXyzbU1eK4b5m",
+          "amount": 920000000000,
+          "kind": "wallet",
+          "label": "",
+          "frozen": false
+        }
+      ]
+    },
+    "launch": null,
+    "checks": {
+      "control": "ok",
+      "holders": "ok",
+      "market": "ok",
+      "lp": "ok",
+      "launch": "not applicable: not launched on pump.fun",
+      "funding": "not applicable: no launch block to trace",
+      "namesakes": "ok"
+    },
+    "namesakes": []
+  }
+}

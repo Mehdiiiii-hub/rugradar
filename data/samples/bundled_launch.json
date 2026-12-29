@@ -1,0 +1,300 @@
+{
+  "sha256": "95d2c9f179bca20766624081e4c33a363f6a6018610b2f77ee05e151502fdbc0",
+  "evidence": {
+    "mint": "GWYnJuj28JrgDKmP4TTjYqDFXvzDzZWeAaEHni1fihXe",
+    "scanned_at": 1798480800,
+    "rpc_host": "synthetic.invalid",
+    "synthetic": true,
+    "name": "Disco Otter",
+    "symbol": "DOTT",
+    "program": "spl-token-2022",
+    "decimals": 6,
+    "supply": 1000000000000000,
+    "mint_authority": null,
+    "freeze_authority": null,
+    "extensions": [
+      {
+        "extension": "metadataPointer",
+        "state": {
+          "authority": null,
+          "metadataAddress": "GWYnJuj28JrgDKmP4TTjYqDFXvzDzZWeAaEHni1fihXe"
+        }
+      },
+      {
+        "extension": "tokenMetadata",
+        "state": {
+          "mint": "GWYnJuj28JrgDKmP4TTjYqDFXvzDzZWeAaEHni1fihXe",
+          "name": "Disco Otter",
+          "symbol": "DOTT",
+          "uri": "https://example.invalid",
+          "updateAuthority": null,
+          "additionalMetadata": []
+        }
+      }
+    ],
+    "name_tricks": [],
+    "curve": {
+      "virtual_tokens": 593000000000000,
+      "virtual_quote": 54283305227,
+      "real_quote": 24283305227
+    },
+    "holders": [
+      {
+        "owner": "649r3vtgv4HnVghuhcce3UU4PmMQmga3AHGDkqNCM8PK",
+        "amount": 520000000000000,
+        "kind": "pool",
+        "label": "pump.fun bonding curve",
+        "frozen": false
+      },
+      {
+        "owner": "65fDXA3KVE8KoCmEpKWjUgdLDy65Qn7DzPVuiUTciA7",
+        "amount": 46000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "2GMT8dFQDrCiFJLfeJC6tTrgwqaHhnxecZMZsmCdweac",
+        "amount": 43000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "324EPgYJapzqqrrpwN26hbyhJjxeF8rWD7hub2BGEnti",
+        "amount": 40999999999999,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "9zvmEvgTawdkVukJPXT4DHStKBKZei4YAMLwhvSk6qQW",
+        "amount": 39000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "DK8QKR67DpbouyQJUxsAGYhuyMvKkPhpz9hRkMQudE6g",
+        "amount": 37000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "7rDFbAMMVfCeT3istMfcs8Cit51udyHqAgpYB5KsaDWV",
+        "amount": 35000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "H4waNbtTJKfKokp1YJvf7G9tpBVcBb3aTM1r3mqP4bx9",
+        "amount": 33000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "Ae7SW7BL3JZS6jU7vx3o7iPsK3jAVR1K8MWcUe59gKgm",
+        "amount": 31000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "FYfF53ZC3NADiPH84HDkHWpJStJRQYT9BQsXWdJCAB5e",
+        "amount": 31000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "HzXHcrFtmPDEws3hufMvU26QHEPgBkZbaqDvXyZ9KyUn",
+        "amount": 29000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "GQUvrgMMXBhJLaa1yNVpKVg7RV44RsrnJ7TAxyNm8sMf",
+        "amount": 22000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "3fXQNfCpyMReLTqEgSYPU9yxB3C1sKJqudeXiTZtY3zE",
+        "amount": 17000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "HTsV7SDDwApd8Kv9x6zw4DQJ5qipHyNyX9XGJTA4TM21",
+        "amount": 13000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "8E57MPqtRseGJ6Eu2Ht1ScMs1nKFJWQxZgBLmsvfgGgi",
+        "amount": 9000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      },
+      {
+        "owner": "86EyxxJw77iG2amiEizfAEhuDTpQD5DL686pUffDWf3G",
+        "amount": 6000000000000,
+        "kind": "wallet",
+        "label": "",
+        "frozen": false
+      }
+    ],
+    "pools": [
+      {
+        "address": "649r3vtgv4HnVghuhcce3UU4PmMQmga3AHGDkqNCM8PK",
+        "dex": "pumpfun",
+        "quote": "So11111111111111111111111111111111111111112",
+        "liquidity_usd": null,
+        "created_at": 1798478280,
+        "buys_24h": 318,
+        "sells_24h": 141,
+        "base_tokens": null,
+        "market_cap_usd": null,
+        "quote_depth_usd": null
+      }
+    ],
+    "lp": null,
+    "launch": {
+      "slot": 391204118,
+      "creator": "Ae7SW7BL3JZS6jU7vx3o7iPsK3jAVR1K8MWcUe59gKgm",
+      "creator_bought": 31000000000000,
+      "creator_holds": 31000000000000,
+      "buyers": {
+        "65fDXA3KVE8KoCmEpKWjUgdLDy65Qn7DzPVuiUTciA7": 46000000000000,
+        "2GMT8dFQDrCiFJLfeJC6tTrgwqaHhnxecZMZsmCdweac": 43000000000000,
+        "324EPgYJapzqqrrpwN26hbyhJjxeF8rWD7hub2BGEnti": 40999999999999,
+        "9zvmEvgTawdkVukJPXT4DHStKBKZei4YAMLwhvSk6qQW": 39000000000000,
+        "DK8QKR67DpbouyQJUxsAGYhuyMvKkPhpz9hRkMQudE6g": 37000000000000,
+        "7rDFbAMMVfCeT3istMfcs8Cit51udyHqAgpYB5KsaDWV": 35000000000000,
+        "H4waNbtTJKfKokp1YJvf7G9tpBVcBb3aTM1r3mqP4bx9": 33000000000000,
+        "FYfF53ZC3NADiPH84HDkHWpJStJRQYT9BQsXWdJCAB5e": 31000000000000,
+        "HzXHcrFtmPDEws3hufMvU26QHEPgBkZbaqDvXyZ9KyUn": 29000000000000
+      },
+      "time": 1798478400,
+      "insiders": [
+        {
+          "wallet": "65fDXA3KVE8KoCmEpKWjUgdLDy65Qn7DzPVuiUTciA7",
+          "bought": 46000000000000,
+          "holds": 46000000000000,
+          "funder": "8jJz6eycVT6CX5MBpRiSABLdDwR6d59sQZgXhBpss3GU",
+          "funder_kind": "wallet",
+          "funded_at": 1798476840,
+          "payment": "funding of 65fDXA3KVE8KoCmEpKWjUgdLDy65Qn7DzPVuiUTciA7",
+          "funder_age": null,
+          "established": false
+        },
+        {
+          "wallet": "2GMT8dFQDrCiFJLfeJC6tTrgwqaHhnxecZMZsmCdweac",
+          "bought": 43000000000000,
+          "holds": 43000000000000,
+          "funder": "8jJz6eycVT6CX5MBpRiSABLdDwR6d59sQZgXhBpss3GU",
+          "funder_kind": "wallet",
+          "funded_at": 1798476900,
+          "payment": "funding of 2GMT8dFQDrCiFJLfeJC6tTrgwqaHhnxecZMZsmCdweac",
+          "funder_age": null,
+          "established": false
+        },
+        {
+          "wallet": "324EPgYJapzqqrrpwN26hbyhJjxeF8rWD7hub2BGEnti",
+          "bought": 40999999999999,
+          "holds": 40999999999999,
+          "funder": "8jJz6eycVT6CX5MBpRiSABLdDwR6d59sQZgXhBpss3GU",
+          "funder_kind": "wallet",
+          "funded_at": 1798476960,
+          "payment": "funding of 324EPgYJapzqqrrpwN26hbyhJjxeF8rWD7hub2BGEnti",
+          "funder_age": null,
+          "established": false
+        },
+        {
+          "wallet": "9zvmEvgTawdkVukJPXT4DHStKBKZei4YAMLwhvSk6qQW",
+          "bought": 39000000000000,
+          "holds": 39000000000000,
+          "funder": "8jJz6eycVT6CX5MBpRiSABLdDwR6d59sQZgXhBpss3GU",
+          "funder_kind": "wallet",
+          "funded_at": 1798477020,
+          "payment": "funding of 9zvmEvgTawdkVukJPXT4DHStKBKZei4YAMLwhvSk6qQW",
+          "funder_age": null,
+          "established": false
+        },
+        {
+          "wallet": "DK8QKR67DpbouyQJUxsAGYhuyMvKkPhpz9hRkMQudE6g",
+          "bought": 37000000000000,
+          "holds": 37000000000000,
+          "funder": "8jJz6eycVT6CX5MBpRiSABLdDwR6d59sQZgXhBpss3GU",
+          "funder_kind": "wallet",
+          "funded_at": 1798477080,
+          "payment": "funding of DK8QKR67DpbouyQJUxsAGYhuyMvKkPhpz9hRkMQudE6g",
+          "funder_age": null,
+          "established": false
+        },
+        {
+          "wallet": "7rDFbAMMVfCeT3istMfcs8Cit51udyHqAgpYB5KsaDWV",
+          "bought": 35000000000000,
+          "holds": 35000000000000,
+          "funder": "8jJz6eycVT6CX5MBpRiSABLdDwR6d59sQZgXhBpss3GU",
+          "funder_kind": "wallet",
+          "funded_at": 1798477140,
+          "payment": "funding of 7rDFbAMMVfCeT3istMfcs8Cit51udyHqAgpYB5KsaDWV",
+          "funder_age": null,
+          "established": false
+        },
+        {
+          "wallet": "H4waNbtTJKfKokp1YJvf7G9tpBVcBb3aTM1r3mqP4bx9",
+          "bought": 33000000000000,
+          "holds": 33000000000000,
+          "funder": "8jJz6eycVT6CX5MBpRiSABLdDwR6d59sQZgXhBpss3GU",
+          "funder_kind": "wallet",
+          "funded_at": 1798477200,
+          "payment": "funding of H4waNbtTJKfKokp1YJvf7G9tpBVcBb3aTM1r3mqP4bx9",
+          "funder_age": null,
+          "established": false
+        },
+        {
+          "wallet": "FYfF53ZC3NADiPH84HDkHWpJStJRQYT9BQsXWdJCAB5e",
+          "bought": 31000000000000,
+          "holds": 31000000000000,
+          "funder": "5c2u1jJ5x8dKXJyms4sTG5rejsH2ckVaUmTkPv53CeQd",
+          "funder_kind": "service",
+          "funded_at": 1797938400,
+          "payment": "funding of FYfF53ZC3NADiPH84HDkHWpJStJRQYT9BQsXWdJCAB5e",
+          "funder_age": null,
+          "established": false
+        },
+        {
+          "wallet": "HzXHcrFtmPDEws3hufMvU26QHEPgBkZbaqDvXyZ9KyUn",
+          "bought": 29000000000000,
+          "holds": 29000000000000,
+          "funder": "",
+          "funder_kind": "unknown",
+          "funded_at": null,
+          "payment": "",
+          "funder_age": null,
+          "established": true
+        }
+      ]
+    },
+    "checks": {
+      "control": "ok",
+      "holders": "ok",
+      "market": "ok",
+      "lp": "not applicable: still on the pump.fun curve, no one holds LP tokens",
+      "launch": "ok",
+      "funding": "ok",
+      "namesakes": "ok"
+    },
+    "namesakes": []
+  }
+}

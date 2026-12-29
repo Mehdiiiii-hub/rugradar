@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+venv/
+.venv/
+# Your own scans stay local.
+cases/*
+!cases/.gitkeep
+reports/*
+!reports/.gitkeep
+!reports/example_report.md
+web/node_modules/
+.streamlit/
